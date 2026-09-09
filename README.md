@@ -1,4 +1,4 @@
-# 🛡️ Reliability-Aware Multimodal Moderation for Bangla Memes
+# 🛡️ Reliability-Aware Multimodal Moderation
 
 ### Studying OCR Utility, Multimodal Fusion, Robustness, and Vision–Language Models Under Text Uncertainty
 
