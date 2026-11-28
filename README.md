@@ -95,8 +95,3 @@ Moderation is a high-stakes task. A useful system should not only be accurate, b
 
 ---
 
-## ⚠️ Repository Scope
-
-The paper is currently under revision, so this repository gives a high-level description only. Implementation details, experimental configurations and results will be released once the paper is published.
-
----
